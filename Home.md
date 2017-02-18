@@ -1,0 +1,1 @@
+* https://github.com/thinktecture/nodejs-aspnetcore-webapi - Very good reference for IdentityServer4 with NodeJS and .NET Core 
