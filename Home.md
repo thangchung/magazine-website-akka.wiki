@@ -1,1 +1,2 @@
 * https://github.com/thinktecture/nodejs-aspnetcore-webapi - Very good reference for IdentityServer4 with NodeJS and .NET Core 
+* https://github.com/cgstevens/Akka.Cluster.Monitor - Reference for auto-registering the nodes in the Cluster.
