@@ -1,0 +1,1 @@
+- http://bartoszsypytkowski.com/how-akka-net-persistence-works/
