@@ -11,5 +11,5 @@
 - https://github.com/petabridge/akka-bootcamp
 - https://buildplease.com/pages/supervisors-csharp/
 - https://petabridge.com/training/akka-design-patterns/
-- 
+- http://www.aaronstannard.com/markedup-akkadotnet/
 
