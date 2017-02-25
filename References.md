@@ -7,4 +7,9 @@
 - http://www.aaronstannard.com/tradeoffs-in-high-performance-software/
 - http://blog.kamkor.me/Akka-Cluster-Load-Balancing/
 - http://prochera.com/blog/2014/07/15/building-a-scalable-and-highly-available-reactive-applications-with-akka-load-balancing-revisited/
+- https://github.com/heynickc/actor_supervision/blob/master/ActorSupervisionDeepDive/OrderProcessorActor.cs
+- https://github.com/petabridge/akka-bootcamp
+- https://buildplease.com/pages/supervisors-csharp/
+- https://petabridge.com/training/akka-design-patterns/
+- 
 
