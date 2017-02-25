@@ -1,1 +1,2 @@
 - http://bartoszsypytkowski.com/how-akka-net-persistence-works/
+- https://github.com/eigengo/akka-patterns
