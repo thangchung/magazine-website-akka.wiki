@@ -10,5 +10,8 @@
 * https://github.com/rogeralsing/Presentations/tree/master/Akka
 * https://www.slideshare.net/KonradDusza1/actor-model-in-net-akkanet-68611742
 
+### Best articles
+* https://petabridge.com/blog/stateful-web-applications/
+
 ### Patterns
 * https://petabridge.com/blog/top-akkadotnet-design-patterns/
