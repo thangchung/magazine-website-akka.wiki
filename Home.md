@@ -8,3 +8,4 @@
 
 ### Presentation
 * https://github.com/rogeralsing/Presentations/tree/master/Akka
+- https://www.slideshare.net/KonradDusza1/actor-model-in-net-akkanet-68611742
