@@ -7,4 +7,4 @@
 * http://blog.devarchive.net/2015/11/saga-vs-process-manager.html
 * https://msdn.microsoft.com/en-us/library/jj591569.aspx?f=255&MSPPError=-2147217396
 * https://dzone.com/articles/are-sagas-and-workflows-same-t
-* 
+* https://pkaczor.blogspot.com/ => explanation about how to using FSM to implement the Sagas
