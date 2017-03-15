@@ -5,6 +5,7 @@
 * https://github.com/pawelkaczor/akka-ddd - scala implementation as well
 * https://github.com/Horusiath/AkkaCQRS - One more reference 
 * https://github.com/JacekKosciesza/InvestSystemsOrg - Big picture of MSA using Azure Service Fabric
+* https://github.com/ArturKarbone/Akka.NETSamples - Examples are very good to have references
 
 ### Presentation
 * https://github.com/rogeralsing/Presentations/tree/master/Akka
