@@ -1,4 +1,4 @@
-* https://github.com/pnieuwenhuis/aspnetcore_basketservice - Akka.net with .NET Core
+* https://github.com/pnieuwenhuis/aspnetcore_basketservice - [Akka.net with .NET Core](https://medium.com/@FurryMogwai/building-a-basket-micro-service-using-asp-net-core-and-akka-net-ea2a32ca59d5)
 * https://github.com/thinktecture/nodejs-aspnetcore-webapi - Very good reference for IdentityServer4 with NodeJS and .NET Core 
 * https://github.com/cgstevens/Akka.Cluster.Monitor - Reference for auto-registering the nodes in the Cluster.
 * https://github.com/hhandoko/akka-dotnet-ddd - How to organise the project with akka.net
